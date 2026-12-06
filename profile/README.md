@@ -1,3 +1,7 @@
+<img src="https://raw.githubusercontent.com/CurrentWorksSL/.github/main/profile/images/banner.png" alt="CurrentWorks. The barrier is never the technology. It is whether the technology can find its process." width="100%">
+
 **CurrentWorks** is an energy deployment intelligence company based in Madrid. We help energy founders read how utilities buy, and we help utility innovation teams see what is coming.
+
+<img src="https://raw.githubusercontent.com/CurrentWorksSL/.github/main/profile/images/tile-currentpulse.png" alt="CurrentPulse. Identifies the key decision moments in long-cycle energy infrastructure projects. Focused on Europe." width="32%"> <img src="https://raw.githubusercontent.com/CurrentWorksSL/.github/main/profile/images/tile-currentinnovation.png" alt="CurrentInnovation. Maps utility challenges, solutions, technologies and startups, so founders can see where a technology has been proven." width="32%"> <img src="https://raw.githubusercontent.com/CurrentWorksSL/.github/main/profile/images/tile-currentops.png" alt="CurrentOps. The business app that runs CurrentWorks: commercial, delivery and finance in one place." width="32%">
 
 [Website](https://currentworks.com) · [LinkedIn](https://www.linkedin.com/company/current-works) · [Current Thinking newsletter](https://www.linkedin.com/newsletters/current-thinking-7379174280099471362/) · [talkfirst@currentworks.com](mailto:talkfirst@currentworks.com)
